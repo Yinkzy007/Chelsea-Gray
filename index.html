@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chelsea Gray Flowers</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="floatGarden" class="float-garden" aria-hidden="true"></div>
+  <div class="petal-glow petal-glow-left" aria-hidden="true"></div>
+  <div class="petal-glow petal-glow-right" aria-hidden="true"></div>
+
+  <main class="page-shell">
+    <section class="hero-card card">
+      <p class="kicker">Las Vegas Aces</p>
+      <h1>Chelsea Gray</h1>
+      <p class="subtitle">A rose-styled tribute to the Point Gawd.</p>
+      <button id="flowerButton" class="flower-button" type="button">
+        click to give the point gawd her flowers
+      </button>
+      <p id="hintText" class="hint-text">Tap once to unlock her flowers and accolades.</p>
+      <p class="rose-line" aria-hidden="true">&#x1F339; &#x2764;&#xFE0F; &#x1F33A; &#x1F496; &#x1F33B;</p>
+    </section>
+
+    <section class="headline-strip card">
+      <p>WNBA Champion. Olympic Gold Medalist. Unrivaled 1-on-1 Champion.</p>
+    </section>
+
+    <section class="carousel card" aria-label="Chelsea Gray photo slider">
+      <div class="carousel-window">
+        <div id="carouselTrack" class="carousel-track">
+          <figure class="slide is-active">
+            <div class="photo-frame">
+              <img src="headshot.jpg" alt="Chelsea Gray headshot">
+            </div>
+          </figure>
+          <figure class="slide">
+            <div class="photo-frame">
+              <img src="Picture1.png" alt="Chelsea Gray in action for the Aces">
+            </div>
+          </figure>
+          <figure class="slide">
+            <div class="photo-frame">
+              <img src="Picture2.png" alt="Chelsea Gray game image">
+            </div>
+          </figure>
+          <figure class="slide">
+            <div class="photo-frame">
+              <img src="Picture3.png" alt="Chelsea Gray celebrating">
+            </div>
+          </figure>
+          <figure class="slide">
+            <div class="photo-frame">
+              <img src="1733760445462.jpg" alt="Chelsea Gray portrait">
+            </div>
+          </figure>
+          <figure class="slide">
+            <div class="photo-frame">
+              <img src="unrivaled-2.jpg" alt="Chelsea Gray at Unrivaled">
+            </div>
+          </figure>
+        </div>
+      </div>
+      <div class="carousel-controls">
+        <button id="prevSlide" class="carousel-btn" type="button" aria-label="Previous slide">&lsaquo;</button>
+        <div id="carouselDots" class="carousel-dots" aria-label="Slide navigation"></div>
+        <button id="nextSlide" class="carousel-btn" type="button" aria-label="Next slide">&rsaquo;</button>
+      </div>
+    </section>
+  </main>
+
+  <section id="accoladeMessage" class="accolade-message" aria-live="polite">
+    <div id="messageCard" class="message-card">
+      <h2>Chelsea Gray Accolades</h2>
+      <p class="message-date">through February 16, 2026</p>
+      <ul>
+        <li>4x WNBA Champion (2016, 2022, 2023, 2025)</li>
+        <li>2022 WNBA Finals MVP</li>
+        <li>2022 WNBA Commissioner&apos;s Cup MVP</li>
+        <li>All-WNBA First Team (2019)</li>
+        <li>2x All-WNBA Second Team (2017, 2023)</li>
+        <li>5x WNBA All-Star (2017, 2018, 2019, 2021, 2023)</li>
+        <li>2023 WNBA Skills Challenge Winner</li>
+        <li>2x Olympic Gold Medalist (Tokyo 2020, Paris 2024)</li>
+        <li>2022 FIBA Women&apos;s World Cup Gold Medalist</li>
+        <li>2025 Unrivaled Champion (Rose BC)</li>
+        <li>2025 Unrivaled Finals MVP</li>
+        <li>2026 Unrivaled 1-on-1 Champion</li>
+      </ul>
+      <button id="closeMessage" class="close-message" type="button">Close</button>
+    </div>
+  </section>
+
+  <div id="roseField" class="rose-field" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
